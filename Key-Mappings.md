@@ -5,6 +5,8 @@
 | &quot;&quot; | `<leader>gtb` | `Gitsigns toggle_current_line_blame` | Gitsigns current line blame |
 | &quot;&quot; | `<leader>gtd` | `Gitsigns toggle_deleted` | Gitsigns deleted |
 | &quot;&quot; | `<leader>gd` | `Gitsigns diffthis` | Gitsigns diff this buffer |
+| &quot;&quot; | `<leader>grh` | `Gitsigns reset_hunk` | Gitsigns reset hunk |
+| &quot;&quot; | `<leader>grb` | `Gitsigns reset_buffer` | Gitsigns reset buffer |
 | &quot;n&quot; | `<leader>tn` | `tabnew` | Create new tab |
 | &quot;n&quot; | `<leader>td` | `tabclose` | Close tab |
 | &quot;n&quot; | `<leader>ts` | `tabnext` | Go to the sub-sequent tab |
