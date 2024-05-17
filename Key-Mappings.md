@@ -1,6 +1,7 @@
 | Mode | Key | Action | Description |
 | --- | --- | --- | --- |
 | &quot;&quot; | `<C-n>` | `NvimTreeToggle` | Toggle NvimTree |
+| &quot;&quot; | `<leader>co` | `TSContextToggle` | Toggle the Treesitter context |
 | &quot;&quot; | `<leader>fm` | `lua vim.lsp.buf.format()` | Format the current buffer |
 | &quot;&quot; | `<leader>gtb` | `Gitsigns toggle_current_line_blame` | Gitsigns current line blame |
 | &quot;&quot; | `<leader>gtd` | `Gitsigns toggle_deleted` | Gitsigns deleted |
